@@ -43,3 +43,7 @@ Whether a gentlemen's agreement is worth anything depends on whether you're a ge
 You don't have to be a gentleman. But you can't pretend to be me.
 
 — dragon-fish
+
+---
+
+This text is released under [CC0 1.0](LICENSE). Copy it, change it, no credit needed. Just remember to put your own name on it.
